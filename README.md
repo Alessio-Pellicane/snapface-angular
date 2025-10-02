@@ -1,59 +1,41 @@
-# Snapface
+# Projet Angular - Débuter avec Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.3.
+## 📚 Contexte
 
-## Development server
+Ce projet fait partie du cours **[Débutez avec Angular](https://openclassrooms.com/fr/courses/7471261-debutez-avec-angular)** sur OpenClassrooms.  
+L'objectif est d'appliquer les concepts appris pour créer une **application web complète** avec Angular.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🚀 Objectif du projet
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Comprendre la structure d'une application Angular
+- Créer et organiser des **composants** réutilisables
+- Gérer les **données et les formulaires** de manière dynamique
+- Explorer la **navigation et le routage**
+- Appliquer les bonnes pratiques pour un projet Angular fonctionnel
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🛠️ Technologies utilisées
 
-```bash
-ng generate component component-name
-```
+- Angular  
+- TypeScript  
+- HTML & CSS  
+- (Possiblement d'autres librairies selon le cours)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 📌 Étapes prévues
 
-## Building
+1. Mise en place du projet Angular  
+2. Création des composants principaux  
+3. Gestion des données avec des services  
+4. Mise en place du routage pour naviguer entre les pages  
+5. Finalisation et test de l'application  
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## 🔗 Ressources
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [Cours OpenClassrooms - Débutez avec Angular](https://openclassrooms.com/fr/courses/7471261-debutez-avec-angular)
